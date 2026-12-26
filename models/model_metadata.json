@@ -1,0 +1,231 @@
+{
+  "selected": "improved",
+  "architecture": "64-Dropout-32-1",
+  "features": {
+    "school": {
+      "options": [
+        "GP",
+        "MS"
+      ],
+      "default": "GP"
+    },
+    "sex": {
+      "options": [
+        "F",
+        "M"
+      ],
+      "default": "F"
+    },
+    "age": {
+      "min": 15,
+      "max": 22,
+      "default": 17
+    },
+    "address": {
+      "options": [
+        "R",
+        "U"
+      ],
+      "default": "U"
+    },
+    "famsize": {
+      "options": [
+        "GT3",
+        "LE3"
+      ],
+      "default": "GT3"
+    },
+    "Pstatus": {
+      "options": [
+        "A",
+        "T"
+      ],
+      "default": "T"
+    },
+    "Medu": {
+      "min": 0,
+      "max": 4,
+      "default": 2
+    },
+    "Fedu": {
+      "min": 0,
+      "max": 4,
+      "default": 2
+    },
+    "Mjob": {
+      "options": [
+        "at_home",
+        "health",
+        "other",
+        "services",
+        "teacher"
+      ],
+      "default": "other"
+    },
+    "Fjob": {
+      "options": [
+        "at_home",
+        "health",
+        "other",
+        "services",
+        "teacher"
+      ],
+      "default": "other"
+    },
+    "reason": {
+      "options": [
+        "course",
+        "home",
+        "other",
+        "reputation"
+      ],
+      "default": "course"
+    },
+    "guardian": {
+      "options": [
+        "father",
+        "mother",
+        "other"
+      ],
+      "default": "mother"
+    },
+    "traveltime": {
+      "min": 1,
+      "max": 4,
+      "default": 1
+    },
+    "studytime": {
+      "min": 1,
+      "max": 4,
+      "default": 2
+    },
+    "failures": {
+      "min": 0,
+      "max": 3,
+      "default": 0
+    },
+    "schoolsup": {
+      "options": [
+        "no",
+        "yes"
+      ],
+      "default": "no"
+    },
+    "famsup": {
+      "options": [
+        "no",
+        "yes"
+      ],
+      "default": "yes"
+    },
+    "paid": {
+      "options": [
+        "no",
+        "yes"
+      ],
+      "default": "no"
+    },
+    "activities": {
+      "options": [
+        "no",
+        "yes"
+      ],
+      "default": "no"
+    },
+    "nursery": {
+      "options": [
+        "no",
+        "yes"
+      ],
+      "default": "yes"
+    },
+    "higher": {
+      "options": [
+        "no",
+        "yes"
+      ],
+      "default": "yes"
+    },
+    "internet": {
+      "options": [
+        "no",
+        "yes"
+      ],
+      "default": "yes"
+    },
+    "romantic": {
+      "options": [
+        "no",
+        "yes"
+      ],
+      "default": "no"
+    },
+    "famrel": {
+      "min": 1,
+      "max": 5,
+      "default": 4
+    },
+    "freetime": {
+      "min": 1,
+      "max": 5,
+      "default": 3
+    },
+    "goout": {
+      "min": 1,
+      "max": 5,
+      "default": 3
+    },
+    "Dalc": {
+      "min": 1,
+      "max": 5,
+      "default": 1
+    },
+    "Walc": {
+      "min": 1,
+      "max": 5,
+      "default": 2
+    },
+    "health": {
+      "min": 1,
+      "max": 5,
+      "default": 4
+    },
+    "absences": {
+      "min": 0,
+      "max": 32,
+      "default": 2
+    }
+  },
+  "target": "G3",
+  "input_dim": 56,
+  "optimizer": "Adam",
+  "learning_rate": 0.001,
+  "loss": "mse",
+  "batch_size": 32,
+  "epochs_completed": 25,
+  "dropout": 0.3,
+  "seed": 42,
+  "best_val_loss": 7.567212104797363,
+  "runs": {
+    "baseline": {
+      "epochs": 100,
+      "seconds": 18.267802953720093,
+      "train_loss": 0.379602313041687,
+      "val_loss": 9.276667594909668,
+      "dropout": 0.0
+    },
+    "improved": {
+      "epochs": 25,
+      "seconds": 7.526059865951538,
+      "train_loss": 6.408721446990967,
+      "val_loss": 7.567212104797363,
+      "dropout": 0.3
+    }
+  },
+  "split": {
+    "train": 454,
+    "validation": 97,
+    "test": 98
+  },
+  "timestamp": "2026-12-26T08:34:34.144987+00:00"
+}
