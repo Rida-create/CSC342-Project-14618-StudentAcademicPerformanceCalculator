@@ -1,0 +1,11 @@
+{
+    "selected_model": "Model B: Improved MLP (64 -> Dropout(0.30) -> 32 -> 1)",
+    "test_samples": 98,
+    "test_metrics": {
+        "mae": 2.366,
+        "mse": 9.9378,
+        "rmse": 3.1524
+    },
+    "residual_mean": 0.5768,
+    "residual_std": 3.0992
+}

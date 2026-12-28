@@ -1,0 +1,24 @@
+{
+    "comparison": [
+        {
+            "Model Configuration": "Model A: Baseline MLP (64 -> 32 -> 1)",
+            "Epochs Completed": 100,
+            "Training Time (s)": 12.875,
+            "Training Loss (MSE)": 0.4597,
+            "Validation Loss (MSE)": 9.1154,
+            "Test MAE": 2.8924,
+            "Test MSE": 13.2605,
+            "Test RMSE": 3.6415
+        },
+        {
+            "Model Configuration": "Model B: Improved MLP (64 -> Dropout(0.30) -> 32 -> 1)",
+            "Epochs Completed": 24,
+            "Training Time (s)": 3.417,
+            "Training Loss (MSE)": 8.482,
+            "Validation Loss (MSE)": 7.7929,
+            "Test MAE": 2.366,
+            "Test MSE": 9.9378,
+            "Test RMSE": 3.1524
+        }
+    ]
+}
